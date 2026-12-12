@@ -27,7 +27,7 @@
                                   "uk":  "ШахеДомашку закрито, тепер вона живе всередині ShahedAI.",
                                   "en":  "ShaheDomashka is retired and now lives inside ShahedAI."
                               },
-                     "icon":  "icons/app.shahe.ai.png",
+                     "icon":  "app.shahe.ai.png",
                      "fork":  false,
                      "license":  "MIT (ShahedCode — на основе MargyCode)",
                      "source":  "https://git.narez.xyz/narezany/MargyCode",
@@ -37,7 +37,7 @@
                      "size":  161219914,
                      "sha256":  "7cec02770e2d71d110e21bc4b1ced9df3988fffd709f3415b5e2fdd8984630d5",
                      "urls":  [
-                                  "https://github.com/OWNER/shahed-store/releases/download/shahedai-v2.1/ShahedAI-2.1.apk"
+                                  "https://github.com/Real-Arsikdog/shahed-store/releases/download/shahedai-v2.1/ShahedAI-2.1.apk"
                               ]
                  },
                  {
@@ -59,7 +59,7 @@
                                        "uk":  "",
                                        "en":  ""
                                    },
-                     "icon":  "icons/com.urok.widget.png",
+                     "icon":  "com.urok.widget.png",
                      "fork":  false,
                      "versionName":  "1.2",
                      "versionCode":  3,
@@ -67,7 +67,7 @@
                      "size":  5655616,
                      "sha256":  "e4e296d94017b1e57732bf01a9a5bfc542ea14025f2584d7130bd161e48df0e5",
                      "urls":  [
-                                  "https://github.com/OWNER/shahed-store/releases/download/shahedutime-v1.2/ShahedUTime-1.2.apk"
+                                  "https://github.com/Real-Arsikdog/shahed-store/releases/download/ShahedUTime-1.2/ShahedUTime-1.2.apk"
                               ]
                  },
                  {
@@ -94,7 +94,7 @@
                                   "uk":  "Створено на основі True Liquid Launcher (автор pau). Змінено лише назву та значок.",
                                   "en":  "Based on True Liquid Launcher (by pau). Only the name and icon are changed."
                               },
-                     "icon":  "icons/com.pau.liqlauncher.png",
+                     "icon":  "com.pau.liqlauncher.png",
                      "fork":  true,
                      "upstream":  "True Liquid Launcher",
                      "source":  "https://t.me/TrueLiquidGlass",
@@ -119,7 +119,7 @@
                                        "uk":  "Версія 1.0: Pink і Кроля.",
                                        "en":  "Version 1.0: Pink and Krolya."
                                    },
-                     "icon":  "icons/app.shahe.ai.plugin.girlbar.png",
+                     "icon":  "app.shahe.ai.plugin.girlbar.png",
                      "fork":  false,
                      "kind":  "plugin",
                      "host":  "app.shahe.ai",
@@ -129,7 +129,7 @@
                      "size":  5239564,
                      "sha256":  "a17efaf03f35fad56ad81a281fd1edc906606729cb59fed68b380723d4a3ff02",
                      "urls":  [
-                                  "https://github.com/OWNER/shahed-store/releases/download/girlbar-v1.0/GirlBar-1.0.apk"
+                                  "https://github.com/Real-Arsikdog/shahed-store/releases/download/GirlBar-1.0/GirlBar-1.0.apk"
                               ]
                  },
                  {
@@ -151,7 +151,7 @@
                                        "uk":  "Версія 1.0.",
                                        "en":  "Version 1.0."
                                    },
-                     "icon":  "icons/com.urok.widget.plugin.ultracustom.png",
+                     "icon":  "com.urok.widget.plugin.ultracustom.png",
                      "fork":  false,
                      "kind":  "plugin",
                      "host":  "com.urok.widget",
@@ -161,7 +161,7 @@
                      "size":  8601,
                      "sha256":  "ea42509e5cdfb53d05d79294ab9b3d1833d8cf32b2b7772dbb44f28d291f6e9a",
                      "urls":  [
-                                  "https://github.com/OWNER/shahed-store/releases/download/ultracustom-v1.0/UltraCustom-1.0.apk"
+                                  "https://github.com/Real-Arsikdog/shahed-store/releases/download/UltraCustom-1.0/UltraCustom-1.0.apk"
                               ]
                  }
              ]
