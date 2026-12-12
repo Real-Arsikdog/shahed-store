@@ -1,0 +1,168 @@
+{
+    "name":  "ShahedStore",
+    "schema":  1,
+    "updated":  "2026-12-12",
+    "apps":  [
+                 {
+                     "id":  "app.shahe.ai",
+                     "name":  "ShahedAI",
+                     "category":  "ai",
+                     "summary":  {
+                                     "ru":  "Школьный помощник на ИИ: решения по шагам и обычный чат",
+                                     "uk":  "Шкільний помічник на ШІ: розв\u0027язки по кроках і звичайний чат",
+                                     "en":  "AI school helper: step-by-step solutions and plain chat"
+                                 },
+                     "description":  {
+                                         "ru":  "Сфотографируй задание — ИИ сам поймёт, что это домашка, и покажет решение по шагам с настоящими дробями, корнями и системами. Если вопрос обычный — просто поболтает. Внутри ещё ShahedCode: ИИ-агент для программирования, который работает прямо на телефоне.",
+                                         "uk":  "Сфотографуй завдання — ШІ сам зрозуміє, що це домашка, і покаже розв\u0027язок по кроках зі справжніми дробами, коренями та системами. Якщо питання звичайне — просто поспілкується. Всередині ще ShahedCode: ШІ-агент для програмування, що працює просто на телефоні.",
+                                         "en":  "Snap a task — the AI works out it\u0027s homework and shows a step-by-step solution with real fractions, roots and systems. If it\u0027s an ordinary question, it just chats. ShahedCode is built in too: a coding agent that runs right on your phone."
+                                     },
+                     "changelog":  {
+                                       "ru":  "Версия 2.1: поддержка плагинов (GirlBar). Версия 2.0: новое имя, общий чат, ShahedCode, Material 3.",
+                                       "uk":  "Версія 2.1: підтримка плагінів (GirlBar). Версія 2.0: нова назва, спільний чат, ShahedCode, Material 3.",
+                                       "en":  "Version 2.1: plugin support (GirlBar). Version 2.0: new name, universal chat, ShahedCode, Material 3."
+                                   },
+                     "note":  {
+                                  "ru":  "ШахеДомашка закрыта и теперь живёт внутри ShahedAI.",
+                                  "uk":  "ШахеДомашку закрито, тепер вона живе всередині ShahedAI.",
+                                  "en":  "ShaheDomashka is retired and now lives inside ShahedAI."
+                              },
+                     "icon":  "icons/app.shahe.ai.png",
+                     "fork":  false,
+                     "license":  "MIT (ShahedCode — на основе MargyCode)",
+                     "source":  "https://git.narez.xyz/narezany/MargyCode",
+                     "versionName":  "2.1",
+                     "versionCode":  3,
+                     "minSdk":  28,
+                     "size":  161219914,
+                     "sha256":  "7cec02770e2d71d110e21bc4b1ced9df3988fffd709f3415b5e2fdd8984630d5",
+                     "urls":  [
+                                  "https://github.com/OWNER/shahed-store/releases/download/shahedai-v2.1/ShahedAI-2.1.apk"
+                              ]
+                 },
+                 {
+                     "id":  "com.urok.widget",
+                     "name":  "ShahedUTime",
+                     "category":  "school",
+                     "summary":  {
+                                     "ru":  "Виджет уроков на рабочий стол: урок или перемена и сколько осталось",
+                                     "uk":  "Віджет уроків на робочий стіл: урок чи перерва і скільки лишилось",
+                                     "en":  "Home-screen lesson widget: lesson or break and time left"
+                                 },
+                     "description":  {
+                                         "ru":  "Прозрачный виджет в стиле Material 3: показывает текущий урок или перемену, полосу прогресса, сколько минут осталось, дату и твой аватар.",
+                                         "uk":  "Прозорий віджет у стилі Material 3: показує поточний урок або перерву, смугу прогресу, скільки хвилин лишилось, дату та твій аватар.",
+                                         "en":  "A transparent Material 3 widget: shows the current lesson or break, a progress bar, minutes left, the date and your avatar."
+                                     },
+                     "changelog":  {
+                                       "ru":  "",
+                                       "uk":  "",
+                                       "en":  ""
+                                   },
+                     "icon":  "icons/com.urok.widget.png",
+                     "fork":  false,
+                     "versionName":  "1.2",
+                     "versionCode":  3,
+                     "minSdk":  26,
+                     "size":  5655616,
+                     "sha256":  "e4e296d94017b1e57732bf01a9a5bfc542ea14025f2584d7130bd161e48df0e5",
+                     "urls":  [
+                                  "https://github.com/OWNER/shahed-store/releases/download/shahedutime-v1.2/ShahedUTime-1.2.apk"
+                              ]
+                 },
+                 {
+                     "id":  "com.pau.liqlauncher",
+                     "name":  "ShahedLauncher",
+                     "category":  "launcher",
+                     "summary":  {
+                                     "ru":  "Лаунчер в стиле жидкого стекла",
+                                     "uk":  "Лаунчер у стилі рідкого скла",
+                                     "en":  "A liquid-glass style launcher"
+                                 },
+                     "description":  {
+                                         "ru":  "ShahedLauncher — это True Liquid Launcher с новым названием и значком. Все функции остаются как в оригинале. Если на телефоне стоит оригинал, сначала удали его: подпись у нас другая, поэтому они не смогут стоять вместе.",
+                                         "uk":  "ShahedLauncher — це True Liquid Launcher з новою назвою та значком. Усі функції залишаються як в оригіналі. Якщо на телефоні стоїть оригінал, спершу видали його: підпис у нас інший, тому вони не зможуть стояти разом.",
+                                         "en":  "ShahedLauncher is True Liquid Launcher with a new name and icon. All features stay as in the original. If the original is installed, remove it first: our signature is different, so the two cannot coexist."
+                                     },
+                     "changelog":  {
+                                       "ru":  "Версия 3.0: ребрендинг.",
+                                       "uk":  "Версія 3.0: ребрендинг.",
+                                       "en":  "Version 3.0: rebrand."
+                                   },
+                     "note":  {
+                                  "ru":  "Основано на True Liquid Launcher (автор pau). Меняются только название и значок.",
+                                  "uk":  "Створено на основі True Liquid Launcher (автор pau). Змінено лише назву та значок.",
+                                  "en":  "Based on True Liquid Launcher (by pau). Only the name and icon are changed."
+                              },
+                     "icon":  "icons/com.pau.liqlauncher.png",
+                     "fork":  true,
+                     "upstream":  "True Liquid Launcher",
+                     "source":  "https://t.me/TrueLiquidGlass",
+                     "soon":  true
+                 },
+                 {
+                     "id":  "app.shahe.ai.plugin.girlbar",
+                     "name":  "GirlBar",
+                     "category":  "plugin",
+                     "summary":  {
+                                     "ru":  "Pink и Кроля сидят на строке ввода ShahedAI",
+                                     "uk":  "Pink і Кроля сидять на рядку вводу ShahedAI",
+                                     "en":  "Pink and Krolya sit on the ShahedAI message bar"
+                                 },
+                     "description":  {
+                                         "ru":  "Плагин для ShahedAI. На строке ввода сидит Pink или Кроля: болтает ножками, говорит, пока ИИ пишет ответ, и машет, когда он закончил. Тап по ней — помашет. Персонажа и размер можно выбрать в настройках ShahedAI: раздел GirlBar появится там после установки плагина.",
+                                         "uk":  "Плагін для ShahedAI. На рядку вводу сидить Pink або Кроля: теліпає ніжками, говорить, поки ШІ пише відповідь, і махає, коли він закінчив. Тап по ній — помахає. Персонажа і розмір можна обрати в налаштуваннях ShahedAI: розділ GirlBar з’явиться там після встановлення плагіна.",
+                                         "en":  "A plugin for ShahedAI. Pink or Krolya sits on the message bar: she swings her legs, talks while the AI is writing and waves when it is done. Tap her to wave. Pick the character and size in ShahedAI settings: a GirlBar section appears there once the plugin is installed."
+                                     },
+                     "changelog":  {
+                                       "ru":  "Версия 1.0: Pink и Кроля.",
+                                       "uk":  "Версія 1.0: Pink і Кроля.",
+                                       "en":  "Version 1.0: Pink and Krolya."
+                                   },
+                     "icon":  "icons/app.shahe.ai.plugin.girlbar.png",
+                     "fork":  false,
+                     "kind":  "plugin",
+                     "host":  "app.shahe.ai",
+                     "versionName":  "1.0",
+                     "versionCode":  1,
+                     "minSdk":  28,
+                     "size":  5239564,
+                     "sha256":  "a17efaf03f35fad56ad81a281fd1edc906606729cb59fed68b380723d4a3ff02",
+                     "urls":  [
+                                  "https://github.com/OWNER/shahed-store/releases/download/girlbar-v1.0/GirlBar-1.0.apk"
+                              ]
+                 },
+                 {
+                     "id":  "com.urok.widget.plugin.ultracustom",
+                     "name":  "UltraCustom",
+                     "category":  "plugin",
+                     "summary":  {
+                                     "ru":  "Выкручивает настройку ShahedUTime на 200%",
+                                     "uk":  "Викручує налаштування ShahedUTime на 200%",
+                                     "en":  "Turns ShahedUTime customisation up to 200%"
+                                 },
+                     "description":  {
+                                         "ru":  "Плагин для ShahedUTime. Открывает вкладку Ultra: диапазоны до 200–300%, свои цвета для каждого блока (в том числе с прозрачностью), градиент, обводка, свечение, настройка волны, аватарки и текста. Есть готовые наборы: Неон, Стекло, Бумага, Терминал и Максимум.",
+                                         "uk":  "Плагін для ShahedUTime. Відкриває вкладку Ultra: діапазони до 200–300%, власні кольори для кожного блока (зокрема з прозорістю), градієнт, обводка, світіння, налаштування хвилі, аватарки та тексту. Є готові набори: Неон, Скло, Папір, Термінал і Максимум.",
+                                         "en":  "A plugin for ShahedUTime. Unlocks the Ultra tab: ranges up to 200–300%, your own colours for every block (with transparency too), gradient, outline, glow, wave, avatar and text tuning. Ready-made sets: Neon, Glass, Paper, Terminal and Maximum."
+                                     },
+                     "changelog":  {
+                                       "ru":  "Версия 1.0.",
+                                       "uk":  "Версія 1.0.",
+                                       "en":  "Version 1.0."
+                                   },
+                     "icon":  "icons/com.urok.widget.plugin.ultracustom.png",
+                     "fork":  false,
+                     "kind":  "plugin",
+                     "host":  "com.urok.widget",
+                     "versionName":  "1.0",
+                     "versionCode":  1,
+                     "minSdk":  28,
+                     "size":  8601,
+                     "sha256":  "ea42509e5cdfb53d05d79294ab9b3d1833d8cf32b2b7772dbb44f28d291f6e9a",
+                     "urls":  [
+                                  "https://github.com/OWNER/shahed-store/releases/download/ultracustom-v1.0/UltraCustom-1.0.apk"
+                              ]
+                 }
+             ]
+}
