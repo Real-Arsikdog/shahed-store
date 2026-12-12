@@ -18,9 +18,9 @@
                                          "en":  "Snap a task — the AI works out it\u0027s homework and shows a step-by-step solution with real fractions, roots and systems. If it\u0027s an ordinary question, it just chats. ShahedCode is built in too: a coding agent that runs right on your phone."
                                      },
                      "changelog":  {
-                                       "ru":  "Версия 2.1: поддержка плагинов (GirlBar). Версия 2.0: новое имя, общий чат, ShahedCode, Material 3.",
-                                       "uk":  "Версія 2.1: підтримка плагінів (GirlBar). Версія 2.0: нова назва, спільний чат, ShahedCode, Material 3.",
-                                       "en":  "Version 2.1: plugin support (GirlBar). Version 2.0: new name, universal chat, ShahedCode, Material 3."
+                                       "ru":  "Версия 2.2: GirlBar работает и в чате ShahedCode. Версия 2.1: поддержка плагинов. Версия 2.0: новое имя, общий чат, ShahedCode, Material 3.",
+                                       "uk":  "Версія 2.2: GirlBar працює і в чаті ShahedCode. Версія 2.1: підтримка плагінів. Версія 2.0: нова назва, спільний чат, ShahedCode, Material 3.",
+                                       "en":  "Version 2.2: GirlBar also works in the ShahedCode chat. Version 2.1: plugin support. Version 2.0: new name, universal chat, ShahedCode, Material 3."
                                    },
                      "note":  {
                                   "ru":  "ШахеДомашка закрыта и теперь живёт внутри ShahedAI.",
@@ -31,13 +31,13 @@
                      "fork":  false,
                      "license":  "MIT (ShahedCode — на основе MargyCode)",
                      "source":  "https://git.narez.xyz/narezany/MargyCode",
-                     "versionName":  "2.1",
-                     "versionCode":  3,
+                     "versionName":  "2.2",
+                     "versionCode":  4,
                      "minSdk":  28,
-                     "size":  161219914,
-                     "sha256":  "7cec02770e2d71d110e21bc4b1ced9df3988fffd709f3415b5e2fdd8984630d5",
+                     "size":  161221470,
+                     "sha256":  "1a18c45d08f7b79f3a07a82eee1883bf88f8443322f2824da9a27eb6579db085",
                      "urls":  [
-                                  "https://github.com/Real-Arsikdog/shahed-store/releases/download/shahedai-v2.1/ShahedAI-2.1.apk"
+                                  "https://github.com/Real-Arsikdog/shahed-store/releases/download/shahedai-v2.2/ShahedAI-2.2.apk"
                               ]
                  },
                  {
@@ -115,21 +115,21 @@
                                          "en":  "A plugin for ShahedAI. Pink or Krolya sits on the message bar: she swings her legs, talks while the AI is writing and waves when it is done. Tap her to wave. Pick the character and size in ShahedAI settings: a GirlBar section appears there once the plugin is installed."
                                      },
                      "changelog":  {
-                                       "ru":  "Версия 1.0: Pink и Кроля.",
-                                       "uk":  "Версія 1.0: Pink і Кроля.",
-                                       "en":  "Version 1.0: Pink and Krolya."
+                                       "ru":  "Версия 1.1: Кроля крупнее и действительно сидит на строке; девочка теперь и в чате ShahedCode. Версия 1.0: Pink и Кроля.",
+                                       "uk":  "Версія 1.1: Кроля більша й справді сидить на рядку; дівчинка тепер і в чаті ShahedCode. Версія 1.0: Pink і Кроля.",
+                                       "en":  "Version 1.1: Krolya is bigger and really sits on the bar; the girl now also appears in the ShahedCode chat. Version 1.0: Pink and Krolya."
                                    },
                      "icon":  "app.shahe.ai.plugin.girlbar.png",
                      "fork":  false,
                      "kind":  "plugin",
                      "host":  "app.shahe.ai",
-                     "versionName":  "1.0",
-                     "versionCode":  1,
+                     "versionName":  "1.1",
+                     "versionCode":  2,
                      "minSdk":  28,
-                     "size":  5239564,
-                     "sha256":  "a17efaf03f35fad56ad81a281fd1edc906606729cb59fed68b380723d4a3ff02",
+                     "size":  5571340,
+                     "sha256":  "024ffdac1861f14bfd9516938053ec618f397abd99c396af8d25680e28dd9453",
                      "urls":  [
-                                  "https://github.com/Real-Arsikdog/shahed-store/releases/download/GirlBar-1.0/GirlBar-1.0.apk"
+                                  "https://github.com/Real-Arsikdog/shahed-store/releases/download/GirlBar-1.1/GirlBar-1.1.apk"
                               ]
                  },
                  {
